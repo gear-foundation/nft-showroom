@@ -4,5 +4,5 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-sails-rs = "0.8.1"
-gstd = { version = "=1.8.1", features = ["debug"] }
+sails-rs = "0.10.0"
+gstd = { version = "=1.10.0", features = ["debug"] }
