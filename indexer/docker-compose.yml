@@ -2,7 +2,7 @@ version: "3"
 
 services:
   db:
-    image: postgres:15
+    image: postgres:15@sha256:dc4093953f104054d485ef4829eb20b7e72d7aec8851de75408333d4002f9dcd
     environment:
       POSTGRES_DB: squid
       POSTGRES_PASSWORD: postgres
