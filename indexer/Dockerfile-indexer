@@ -1,4 +1,4 @@
-FROM node:18-alpine AS node
+FROM node:18-alpine@sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e AS node
 RUN apk add g++ make python3
 RUN npm i -g @subsquid/cli@latest --force
 RUN npm i -g typescript@5.2.2 --force

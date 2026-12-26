@@ -1,4 +1,4 @@
-FROM node:18.17.0-alpine
+FROM node:18.17.0-alpine@sha256:58878e9e1ed3911bdd675d576331ed8838fc851607aed3bb91e25dfaffab3267
 
 ENV NODE_ENV=production
 RUN npm install -g @nestjs/cli
